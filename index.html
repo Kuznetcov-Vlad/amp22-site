@@ -2,48 +2,40 @@
 <html lang="ru">
 <head>
   <!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113991793', 'ym');
-
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
     ym(113991793, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/113991793" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/113991793" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>АМП22 — Укладка тротуарной плитки в Барнауле</title>
 
   <!-- Bootstrap 4 (CSS) -->
-  <link rel="stylesheet"
-        rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" crossorigin="anonymous">
-          <!-- Твои стили -->
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/2662/2662503.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+  <!-- SweetAlert 2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 <body>
 
   <!-- ================= ШАПКА ================= -->
   <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
     <div class="container">
-
-      <!-- Логотип -->
-      <a class="navbar-brand font-weight-bold" href="index.html">
-        АМП22
-      </a>
-
-      <!-- Кнопка-гамбургер для мобильных -->
+      <a class="navbar-brand font-weight-bold" href="index.html">АМП22</a>
+      
       <button class="navbar-toggler" type="button" data-toggle="collapse"
               data-target="#mainMenu" aria-controls="mainMenu"
               aria-expanded="false" aria-label="Меню">
         <span class="navbar-toggler-icon"></span>
       </button>
 
-      <!-- Меню -->
       <div class="collapse navbar-collapse" id="mainMenu">
         <ul class="navbar-nav mx-auto">
           <li class="nav-item"><a class="nav-link" href="#">Услуги</a></li>
@@ -53,7 +45,6 @@
           <li class="nav-item"><a class="nav-link" href="#">Контакты</a></li>
         </ul>
 
-        <!-- Телефон и кнопка -->
         <div class="d-flex align-items-center">
           <a href="tel:+79833824611" class="mr-3 font-weight-bold text-dark">
             +7 (983) 382-46-11
@@ -61,14 +52,13 @@
           <a href="order.html" class="btn btn-outline-warning">Заказать звонок</a>
         </div>
       </div>
-
     </div>
   </nav>
 
   <!-- ================= БАННЕР ================= -->
   <section class="bg-secondary text-white py-5">
     <div class="container py-5">
-      <span class="badge badge-light mb-3">РАБОТАЕМ С 2019 ГОДА</span>
+      <span class="badge badge-light mb-3">РАБОТАЕМ С 2012 ГОДА</span>
 
       <h1 class="display-4 font-weight-bold mb-3">
         Укладка тротуарной плитки<br>в Барнауле под ключ
@@ -194,7 +184,11 @@
   </footer>
 
   <!-- ================= СКРИПТЫ BOOTSTRAP ================= -->
-  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Наш скрипт (подключается на всякий случай, на главной он просто не найдет форму и тихо завершится) -->
+  <script src="site.js"></script>
+
 </body>
 </html>
